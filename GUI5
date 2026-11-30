@@ -650,8 +650,8 @@ function OrionLib:MakeWindow(WindowConfig)
 	-- ── TitleIcon in die TopBar einhängen ─────────────────────────────────
 	if WindowConfig.TitleIcon ~= "" then
 		local TitleIconImage = SetProps(MakeElement("Image", WindowConfig.TitleIcon), {
-    		Size     = UDim2.new(0, 34, 0, 34),   -- war 20x20, jetzt 28x28
-    		PPosition = UDim2.new(0, 19, 0, 8),   -- leicht nach oben/links korrigiert damit's mittig bleibt
+    		Size     = UDim2.new(0, 30, 0, 30),   -- war 20x20, jetzt 28x28
+    		Position = UDim2.new(0, 21, 0, 10),   -- leicht nach oben/links korrigiert damit's mittig bleibt
     		ImageColor3 = Color3.fromRGB(255, 255, 255),
     		Name        = "TitleIcon"
 		})
